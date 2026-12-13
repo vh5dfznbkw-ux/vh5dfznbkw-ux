@@ -38,7 +38,9 @@ I am focused on **Ethical Hacking, Linux, and Networking**. I enjoy exploring ho
 | 4 | JS | (https://github.com/vh5dfznbkw-ux/js-module) | Работа с js |
 | 5 | BASH | (https://github.com/vh5dfznbkw-ux/bash-module) | Работа с терминалом |
 | 6 | XSS | (https://github.com/vh5dfznbkw-ux/XSS-module) | Инеькции |
-| 7 | ... | ... | ... |
+| 7 | SQL | (https://github.com/vh5dfznbkw-ux/SQL) | Работа с иньекциями |
+| 8 | ... | ... | ... |
+| 9 | ... | ... | ... |
 
 ## Как это устроено
 Каждое задание лежит в отдельной папке внутри этого репозитория (или в отдельном репозитории — см. ссылки).
